@@ -8,6 +8,11 @@ Version number changes (major.minor.micro) in this package denote the following:
 - A minor version will increase if one or more packages contained in the Docker image add new, backwards-compatible features, or if a new package is added to the Docker image.
 - A major version will increase if there are any backwards-incompatible changes in any of the packages contained in this Docker image, or any other backwards-incompabile changes in the execution environment.
 
+## [6.0.1] - 2026-12-17
+
+- ca-certificates -> 20261130ubuntu0.22.04.1 or later and certifi -> 2026.10.19 or later, so neither trusts emSign ECC Root CA - G3 or AAA Certificate Services, the two roots that chain to the compromised eMudhra intermediates
+- Built on the 6.0.0 image, so every other package is unchanged
+
 ## [6.0.0] - 2024-08-06
 
 - rocker/verse -> 4.4.1
