@@ -11,6 +11,7 @@ Version number changes (major.minor.micro) in this package denote the following:
 ## [6.0.1] - 2026-12-17
 
 - ca-certificates -> 20261130ubuntu0.22.04.1 or later and certifi -> 2026.10.19 or later, so neither trusts emSign ECC Root CA - G3 or AAA Certificate Services, the two roots that chain to the compromised eMudhra intermediates
+- Both also drop the other roots Mozilla has removed since 6.0.0's versions, 50 from the OS bundle and 47 from certifi, among them DigiCert Global Root CA, GlobalSign Root CA, Baltimore CyberTrust Root and the Entrust roots, and add newer ones
 - Built on the 6.0.0 image, so every other package is unchanged
 
 ## [6.0.0] - 2024-08-06
